@@ -29,13 +29,13 @@ vector<size_t> patternMatching(string text, string pattern){
     int j=1,k=1;
     while(k<=n){
         getStarted:{
-            while(text[k]!=a)k++;
+            while(text[k]!=a) ++k;
             if(k>n)return matchedPosition;
         }
         goto loop;
         
         charMatched:{
-            j++;k++;
+            ++j; ++k;
             if(j>m){
                 j=next[j];
                 matchedPosition.push_back(k-m);
@@ -50,7 +50,7 @@ vector<size_t> patternMatching(string text, string pattern){
                 goto getStarted;
             }
             if(j==0){
-                j=1;k++;
+                j=1; ++k;
                 goto getStarted;
             }
         }while(j>0);
