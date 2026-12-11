@@ -16,7 +16,7 @@ array<ll,3> extgcd(const ll a,const ll b){
 ll modinv (const ll a, const ll p) { // (a^{-1} \pmod p)
     auto [GCD, s, t] = extgcd(a,p);
     if(GCD!=1){
-        throw std::invalid_argument("GCD(a,p) != 1");
+        throw std::invalid_argument("GCD(" + to_string(a) + ", " +to_string(p)+") = " + to_string(GCD) + " != 1");
         return -1;
     }else{
         return (p + s) % p;
