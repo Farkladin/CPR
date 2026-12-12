@@ -1,8 +1,8 @@
 /*
   See: https://acmicpc.net/problem/27718
   0: 교점이 없음 (No intersection)
-  1: 교점이 정확히 하나 있으며, 그 교점이 적어도 한 선분의 끝점임 (Exactly one intersection, a vertex)
-  2: 교점이 정확히 하나 있으며, 그 교점이 어느 선분의 끝점도 아님 (Exactly one intersectoin, not a vertex)
+  1: 교점이 정확히 하나 있으며, 그 교점이 적어도 한 선분의 끝점임 (Exactly one intersection, which is a vertex)
+  2: 교점이 정확히 하나 있으며, 그 교점이 어느 선분의 끝점도 아님 (Exactly one intersectoin, which is not a vertex)
   3: 교점이 무한히 많이 있음 (Infinetly many intersections)
 */
 
